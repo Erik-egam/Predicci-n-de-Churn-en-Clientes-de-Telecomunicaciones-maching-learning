@@ -1,0 +1,19 @@
+[project]
+name = "ia-telco-customer-churn"
+version = "0.1.0"
+description = "Predicción de abandono de clientes (Churn) en telecomunicaciones con Machine Learning"
+readme = "README.md"
+authors = [
+    { name = "rozoa" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.0.0",
+    "scikit-learn>=1.0.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.13.0",
+]
+
+[dependency-groups]
+dev = []
