@@ -7,4 +7,21 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
+
+# Data generated
+data/processed/*.csv
+!data/raw/*.csv
+
+# Outputs
+outputs/figures/*.png
+
+# Models
+models/*.pkl
+
+# Logs
+logs/*.txt
+logs/*.csv
+
+# OS
+.DS_Store
